@@ -1,7 +1,8 @@
 # EXPERIMENT 01 - Simulation of a Button-Controlled Traffic Signal System Using Raspberry Pi
-## Name:
 
-## Reg No:
+## Name: Naneshvaran C
+
+## Reg No: 212224110038
 
 # Aim:
 To design and simulate a traffic signal control system using Raspberry Pi, where a push button is used to control the traffic signal sequence.
@@ -82,9 +83,46 @@ Step 6: Verify the output
 3. Check the timing of each traffic signal.
 4. Repeat the experiment by pressing the button multiple times.
 # Output
-* Python code
-* Circuit Connection
-* Code Execution Output
+##  Python code
+```
+
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+
+red = 17
+yellow = 27
+green = 22
+
+GPIO.setup(red, GPIO.OUT)
+GPIO.setup(yellow, GPIO.OUT)
+GPIO.setup(green, GPIO.OUT)
+
+while True:
+    GPIO.output(red, 1)
+    GPIO.output(yellow, 0)
+    GPIO.output(green, 0)
+    time.sleep(5)
+
+    GPIO.output(red, 0)
+    GPIO.output(yellow, 0)
+    GPIO.output(green, 1)
+    time.sleep(5)
+
+    GPIO.output(red, 0)
+    GPIO.output(yellow, 1)
+    GPIO.output(green, 0)
+    time.sleep(2)
+
+```
+##  Circuit Connection
+* <img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/4a43e468-0269-4e06-97dd-1b9b9b2f04f8" />
+
+## Code Execution Output
+<img width="864" height="1152" alt="WhatsApp Image 2026-12-07 at 2 27 09 PM (1)" src="https://github.com/user-attachments/assets/5b22e530-9e29-48f3-903b-633689e8498b" />
+
+
 
 # Result
 The button-controlled traffic signal system was designed and simulated successfully using Raspberry Pi. The push button was used to trigger the traffic signal sequence, and the Red, Yellow, and Green LEDs operated according to the programmed logic.
