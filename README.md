@@ -117,7 +117,8 @@ while True:
 
 ```
 ##  Circuit Connection
-* <img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/4a43e468-0269-4e06-97dd-1b9b9b2f04f8" />
+
+<img width="1040" height="672" alt="Screenshot 2026-12-08 092434" src="https://github.com/user-attachments/assets/5bcc5a9c-3080-4872-9210-03e020468365" />
 
 ## Code Execution Output
 
