@@ -120,7 +120,8 @@ while True:
 * <img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/4a43e468-0269-4e06-97dd-1b9b9b2f04f8" />
 
 ## Code Execution Output
-<img width="864" height="1152" alt="WhatsApp Image 2026-12-07 at 2 27 09 PM (1)" src="https://github.com/user-attachments/assets/5b22e530-9e29-48f3-903b-633689e8498b" />
+
+<img width="1033" height="582" alt="Screenshot 2026-12-08 092207" src="https://github.com/user-attachments/assets/978d2af3-2048-4cf4-af1e-4825bfdf5f0d" />
 
 
 
